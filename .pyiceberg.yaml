@@ -1,0 +1,5 @@
+catalog:
+  sandbox:
+    type: sql
+    uri: sqlite:///C:/Users/megha/Documents/ResearchWork/PyIceberg/tmp/warehouse/pyiceberg_catalog.db
+    warehouse: file:///C:/Users/megha/Documents/ResearchWork/PyIceberg/tmp/warehouse
